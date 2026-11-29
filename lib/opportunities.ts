@@ -1,4 +1,5 @@
 import data from "@/data/opportunities.json";
+import { EARN_DISCLAIMER, safeTags } from "./safety";
 import schedule from "@/data/schedule.json";
 
 export type Perk = { e: string; t: string };
@@ -111,7 +112,7 @@ export function upcomingDates(from = new Date(), days = 7): Date[] {
 }
 
 export function captionFor(o: Opportunity): { title: string; description: string } {
-  const tags = [...o.tags, "#fundintech", "#opportunity", "#fyp"];
+  const tags = safeTags([...o.tags, ...(o.kind === "earn" ? ["#remotework", "#careers"] : []), "#fundintech", "#opportunity", "#fyp"]);
   const description = [
     `${o.title}: ${o.highlight} ${o.highlightLabel.toLowerCase()} 🔥`,
     "",
@@ -122,7 +123,7 @@ export function captionFor(o: Opportunity): { title: string; description: string
     "",
     `💬 Comment "${COMMENT_KEYWORD}" and I'll send you the direct link, or tap the link in my bio 🔗`,
     "📌 Save this & tag a friend who needs it.",
-    "⚠️ Always apply on the official website. Never pay an agent.",
+    o.kind === "earn" ? EARN_DISCLAIMER : "⚠️ Always apply on the official website. Never pay an agent.",
     "",
     tags.join(" "),
     ...(o.photo ? ["", `📷 ${o.photo.credit}${o.photo.source ? ` ${o.photo.source}` : ""}`] : []),

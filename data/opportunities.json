@@ -59,7 +59,7 @@
    "#coding",
    "#AI",
    "#devpost",
-   "#makemoneyonline"
+   "#remotework"
   ]
  },
  {
@@ -184,7 +184,7 @@
    "#quantum",
    "#AI",
    "#datascience",
-   "#makemoneyonline"
+   "#remotework"
   ]
  },
  {
@@ -379,7 +379,7 @@
   "kind": "earn",
   "verified": true,
   "label": "REMOTE JOB",
-  "kicker": "EARN",
+  "kicker": "AI CAREERS",
   "hero": "1f9d1-200d-1f4bb",
   "badges": [
    "1f4b5",
@@ -387,9 +387,9 @@
    "1f3e0"
   ],
   "title": "Train AI From Home with Outlier",
-  "highlight": "UP TO $50/HR",
-  "highlightLabel": "PAID WEEKLY",
-  "subtitle": "Get paid to write, check and improve AI answers in your field or language",
+  "highlight": "REMOTE AI TRAINING",
+  "highlightLabel": "USE YOUR DEGREE OR LANGUAGE",
+  "subtitle": "Help write, check and improve AI answers in your field or language",
   "host": "Outlier AI",
   "location": "Remote · roles vary by country",
   "deadlineISO": "2027-12-31",
@@ -397,11 +397,11 @@
   "perks": [
    {
     "e": "1f9e0",
-    "t": "Math & STEM experts: up to $50/hr"
+    "t": "Math & STEM expert projects"
    },
    {
     "e": "1f30d",
-    "t": "Language roles: ~$6 to $30/hr"
+    "t": "Language & writing projects"
    },
    {
     "e": "1f4c5",
@@ -409,7 +409,7 @@
    },
    {
     "e": "1f4b3",
-    "t": "Paid weekly (PayPal / AirTM)"
+    "t": "Free to join, no fees"
    }
   ],
   "eligibility": [
@@ -422,7 +422,7 @@
    "Open the Outlier opportunities page",
    "Pick a role for your skill & country",
    "Complete the assessment",
-   "Start tasks & get paid weekly"
+   "Start working on projects"
   ],
   "link": "outlier.ai",
   "sources": [
@@ -432,9 +432,8 @@
   "tags": [
    "#remotework",
    "#AIjobs",
-   "#workfromhome",
-   "#sidehustle",
-   "#makemoneyonline"
+   "#careers",
+   "#opportunities"
   ],
   "photo": {
    "file": "outlier-ai-trainer.jpg",
@@ -570,7 +569,7 @@
    "#coding",
    "#atlassian",
    "#devpost",
-   "#makemoneyonline"
+   "#remotework"
   ],
   "photo": {
    "file": "codegeist-2026.jpg",
@@ -705,7 +704,7 @@
    "#machinelearning",
    "#neurips",
    "#datascience",
-   "#makemoneyonline"
+   "#remotework"
   ],
   "photo": {
    "file": "smart-buildings-kaggle.jpg",
@@ -840,7 +839,7 @@
    "#math",
    "#coding",
    "#puzzle",
-   "#makemoneyonline"
+   "#remotework"
   ],
   "photo": {
    "file": "squares-in-squares-kaggle.jpg",
@@ -920,7 +919,7 @@
   "id": "dataannotation-ai",
   "kind": "earn",
   "label": "REMOTE AI WORK",
-  "kicker": "GET PAID",
+  "kicker": "AI CAREERS",
   "hero": "1f916",
   "badges": [
    "1f4b5",
@@ -928,8 +927,8 @@
    "1f3e0"
   ],
   "title": "Train AI with DataAnnotation",
-  "highlight": "$20+/HR",
-  "highlightLabel": "CHATTING WITH AI, FROM HOME",
+  "highlight": "REMOTE AI WORK",
+  "highlightLabel": "CHAT WITH AI, FROM HOME",
   "subtitle": "Rate chatbot answers, compare AI outputs and test image generators",
   "host": "DataAnnotation",
   "location": "Remote · roles vary by country",
@@ -939,15 +938,15 @@
   "perks": [
    {
     "e": "1f4ac",
-    "t": "General AI tasks: from ~$20–$25/hr"
+    "t": "General AI chat & rating tasks"
    },
    {
     "e": "1f4bb",
-    "t": "Coding projects: $40+/hr"
+    "t": "Coding projects for developers"
    },
    {
     "e": "1f310",
-    "t": "Multilingual projects: $20+/hr"
+    "t": "Multilingual projects"
    },
    {
     "e": "1f3e0",
@@ -964,7 +963,7 @@
    "Open dataannotation.tech",
    "Pick a role (generalist, coding, language)",
    "Take the starter assessment",
-   "Unlock paid projects"
+   "Unlock projects that fit you"
   ],
   "link": "dataannotation.tech",
   "sources": [
@@ -974,9 +973,8 @@
   "tags": [
    "#remotework",
    "#AIjobs",
-   "#workfromhome",
-   "#sidehustle",
-   "#makemoneyonline"
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -1045,17 +1043,17 @@
  {
   "id": "prolific-studies",
   "kind": "earn",
-  "label": "SIDE HUSTLE",
-  "kicker": "GET PAID",
+  "label": "RESEARCH STUDIES",
+  "kicker": "SHARE YOUR VIEWS",
   "hero": "1f4dd",
   "badges": [
    "1f4b5",
    "1f9e0",
    "1f4f1"
   ],
-  "title": "Take Paid Research Studies on Prolific",
-  "highlight": "$8+/HR",
-  "highlightLabel": "MINIMUM PAY, ANSWER STUDIES",
+  "title": "Join Research Studies on Prolific",
+  "highlight": "ACADEMIC STUDIES",
+  "highlightLabel": "TAKE PART IN REAL RESEARCH",
   "subtitle": "Universities & companies pay you to take part in surveys and experiments",
   "host": "Prolific",
   "location": "Remote · available in 38+ countries",
@@ -1065,19 +1063,19 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "Minimum £6 / $8 per hour"
-   },
-   {
-    "e": "1f9e0",
     "t": "Real academic research studies"
    },
    {
-    "e": "23f0",
+    "e": "1f9e0",
     "t": "Studies from 2 to 30+ minutes"
    },
    {
-    "e": "1f3e0",
+    "e": "23f0",
     "t": "From your phone or laptop"
+   },
+   {
+    "e": "1f3e0",
+    "t": "Free to join"
    }
   ],
   "eligibility": [
@@ -1090,7 +1088,7 @@
    "Sign up as a participant on prolific.com",
    "Verify your account & fill your profile",
    "Accept studies that match you",
-   "Cash out once you hit the minimum"
+   "Track your rewards in the dashboard"
   ],
   "link": "prolific.com",
   "sources": [
@@ -1098,11 +1096,11 @@
    "https://researcher-help.prolific.com/en/articles/445239-what-is-your-pricing"
   ],
   "tags": [
-   "#sidehustle",
-   "#makemoneyonline",
    "#surveys",
-   "#workfromhome",
-   "#studentlife"
+   "#studentlife",
+   "#remotework",
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -1173,7 +1171,7 @@
   "id": "alignerr-ai",
   "kind": "earn",
   "label": "REMOTE AI WORK",
-  "kicker": "EARN UP TO",
+  "kicker": "AI CAREERS",
   "hero": "1f9e0",
   "badges": [
    "1f4b5",
@@ -1181,8 +1179,8 @@
    "1f4c5"
   ],
   "title": "AI Training Jobs on Alignerr",
-  "highlight": "$120/HR",
-  "highlightLabel": "FOR EXPERTS, REMOTE",
+  "highlight": "EXPERT AI ROLES",
+  "highlightLabel": "REMOTE, FLEXIBLE CONTRACTS",
   "subtitle": "Teach AI models with your knowledge. Many roles need no AI experience",
   "host": "Alignerr",
   "location": "Remote · flexible contract",
@@ -1192,7 +1190,7 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "Roles from ~$30 to $120/hr"
+    "t": "Roles for subject & language experts"
    },
    {
     "e": "1f4c5",
@@ -1204,7 +1202,7 @@
    },
    {
     "e": "1f4b8",
-    "t": "Weekly payouts"
+    "t": "Free to apply"
    }
   ],
   "eligibility": [
@@ -1217,7 +1215,7 @@
    "Open alignerr.com/jobs",
    "Pick a role that fits your skills",
    "Apply & pass the screening",
-   "Start tasks, get paid weekly"
+   "Start tasks from home"
   ],
   "link": "alignerr.com",
   "sources": [
@@ -1226,9 +1224,8 @@
   "tags": [
    "#AIjobs",
    "#remotework",
-   "#workfromhome",
-   "#sidehustle",
-   "#makemoneyonline"
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -1297,8 +1294,8 @@
  {
   "id": "usertesting-2026",
   "kind": "earn",
-  "label": "SIDE HUSTLE",
-  "kicker": "GET PAID",
+  "label": "USER TESTING",
+  "kicker": "SHARE YOUR OPINION",
   "hero": "1f4f1",
   "badges": [
    "1f4b5",
@@ -1306,8 +1303,8 @@
    "1f4bb"
   ],
   "title": "Test Websites with UserTesting",
-  "highlight": "$10/TEST",
-  "highlightLabel": "SAY WHAT YOU THINK, GET PAID",
+  "highlight": "TEST WEBSITES",
+  "highlightLabel": "SAY WHAT YOU THINK OUT LOUD",
   "subtitle": "Companies pay you to try their apps and websites and talk through it",
   "host": "UserTesting",
   "location": "Remote · availability varies by country",
@@ -1317,32 +1314,32 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "$10 per 20-min test"
+    "t": "Short website & app tests"
    },
    {
     "e": "1f3a4",
-    "t": "Live interviews: $30–$120"
+    "t": "Live interviews with product teams"
    },
    {
     "e": "1f4b3",
-    "t": "Paid to PayPal"
+    "t": "Free to join, no skills needed"
    },
    {
     "e": "2705",
-    "t": "Free to join, no skills needed"
+    "t": "Work from home"
    }
   ],
   "eligibility": [
    "18 years or older",
    "Computer with a microphone",
    "Speak your thoughts clearly",
-   "Pass the unpaid practice test"
+   "Pass the practice test"
   ],
   "steps": [
    "Apply as a contributor on usertesting.com",
    "Complete the practice test",
    "Answer screener questions",
-   "Do tests, get paid ~14 days later"
+   "Do tests from home"
   ],
   "link": "usertesting.com/get-paid-to-test",
   "sources": [
@@ -1350,11 +1347,11 @@
    "https://support.usertesting.com/hc/en-us/articles/4405116832019-FAQ-Payments"
   ],
   "tags": [
-   "#sidehustle",
-   "#makemoneyonline",
-   "#workfromhome",
    "#usertesting",
-   "#onlinejobs"
+   "#onlinejobs",
+   "#remotework",
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -1480,7 +1477,7 @@
    "#imaginecup",
    "#microsoft",
    "#entrepreneur",
-   "#makemoneyonline"
+   "#remotework"
   ],
   "verified": true
  },
@@ -1569,7 +1566,7 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "Examples: $8/hr India, $23/hr Australia"
+    "t": "Roles in many countries"
    },
    {
     "e": "1f4c5",
@@ -1581,7 +1578,7 @@
    },
    {
     "e": "1f393",
-    "t": "Paid training & calibration"
+    "t": "Training & calibration provided"
    }
   ],
   "eligibility": [
@@ -1603,10 +1600,10 @@
   ],
   "tags": [
    "#remotework",
-   "#workfromhome",
    "#parttimejob",
-   "#sidehustle",
-   "#onlinejobs"
+   "#onlinejobs",
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -1677,7 +1674,7 @@
   "id": "testio-2026",
   "kind": "earn",
   "label": "BEGINNER FRIENDLY",
-  "kicker": "GET PAID TO",
+  "kicker": "LEARN SOFTWARE TESTING",
   "hero": "1f4f1",
   "badges": [
    "1f4b5",
@@ -1687,7 +1684,7 @@
   "title": "Find Bugs in Apps with Test IO",
   "highlight": "TEST APPS",
   "highlightLabel": "& WEBSITES, NO EXPERIENCE",
-  "subtitle": "Get paid for every bug you find in real apps and websites",
+  "subtitle": "Find bugs in real apps and websites: a real tech skill",
   "host": "Test IO",
   "location": "Remote · worldwide",
   "deadlineISO": "2027-12-31",
@@ -1696,7 +1693,7 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "Paid per accepted bug"
+    "t": "Rewards per accepted bug"
    },
    {
     "e": "1f393",
@@ -1721,18 +1718,17 @@
    "Sign up at test.io/freelancer",
    "Finish the onboarding course",
    "Join test cycles",
-   "Report bugs, get paid"
+   "Report bugs, build your profile"
   ],
   "link": "test.io/freelancer",
   "sources": [
    "https://test.io/freelancer"
   ],
   "tags": [
-   "#makemoneyonline",
-   "#sidehustle",
    "#softwaretesting",
-   "#workfromhome",
-   "#nofaceaccount"
+   "#remotework",
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -1855,8 +1851,8 @@
    "#hackathon",
    "#gamedev",
    "#reddit",
-   "#makemoneyonline",
-   "#coding"
+   "#coding",
+   "#remotework"
   ],
   "verified": true
  },
@@ -1864,7 +1860,7 @@
   "id": "mindrift-ai-2026",
   "kind": "earn",
   "label": "AI TRAINING JOBS",
-  "kicker": "EARN FROM HOME",
+  "kicker": "AI CAREERS",
   "hero": "1f916",
   "badges": [
    "1f4b5",
@@ -1872,8 +1868,8 @@
    "1f4bb"
   ],
   "title": "Train AI with Mindrift",
-  "highlight": "$15–$100+/HR",
-  "highlightLabel": "DEPENDING ON PROJECT & SKILLS",
+  "highlight": "AI TRAINING PROJECTS",
+  "highlightLabel": "WRITING, CODING & EXPERT TASKS",
   "subtitle": "Freelance AI training projects: writing, coding, expert tasks",
   "host": "Mindrift",
   "location": "Remote · open worldwide",
@@ -1882,15 +1878,15 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "From ~$15 to $100+/hr by project"
+    "t": "Writing & editing projects"
    },
    {
     "e": "1f4bb",
-    "t": "Coding projects listed $32–$90+/hr"
+    "t": "Coding projects"
    },
    {
     "e": "1f4c5",
-    "t": "Paid bi-weekly"
+    "t": "Expert projects for specialists"
    },
    {
     "e": "1f3e0",
@@ -1907,7 +1903,7 @@
    "Open mindrift.ai",
    "Register or apply with your CV",
    "Pass assessments & verify ID",
-   "Do tasks, get paid bi-weekly"
+   "Complete project tasks"
   ],
   "link": "mindrift.ai",
   "sources": [
@@ -1918,26 +1914,26 @@
   "tags": [
    "#remotework",
    "#ai",
-   "#makemoneyonline",
-   "#sidehustle",
-   "#freelance"
+   "#freelance",
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
  {
   "id": "respondent-2026",
   "kind": "earn",
-  "label": "PAID RESEARCH",
-  "kicker": "GET PAID FOR YOUR OPINION",
+  "label": "USER RESEARCH",
+  "kicker": "SHARE YOUR OPINION",
   "hero": "1f4ac",
   "badges": [
    "1f4b5",
    "1f4bb",
    "1f3a4"
   ],
-  "title": "Paid Studies on Respondent",
-  "highlight": "$50–$400+",
-  "highlightLabel": "TYPICAL STUDY PAYOUTS",
+  "title": "Research Studies on Respondent",
+  "highlight": "RESEARCH STUDIES",
+  "highlightLabel": "INTERVIEWS, FOCUS GROUPS & TESTS",
   "subtitle": "Join interviews, focus groups & tests run by researchers",
   "host": "Respondent",
   "location": "Remote · studies vary by country",
@@ -1946,15 +1942,15 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "Most studies: $50–$400+"
+    "t": "Interviews with real researchers"
    },
    {
     "e": "1f3a4",
-    "t": "Focus groups: ~$150–$350+"
+    "t": "Focus groups"
    },
    {
     "e": "1f4dd",
-    "t": "Surveys: ~$10–$75"
+    "t": "Surveys & product tests"
    },
    {
     "e": "1f3e0",
@@ -1971,17 +1967,16 @@
    "Open respondent.io",
    "Sign up as a participant",
    "Apply to studies that fit you",
-   "Join the session, get paid"
+   "Join the session from home"
   ],
   "link": "respondent.io",
   "sources": [
    "https://www.respondent.io/become-a-participant"
   ],
   "tags": [
-   "#makemoneyonline",
-   "#sidehustle",
    "#remotework",
-   "#paidstudies"
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -2044,14 +2039,15 @@
    "#hackathon",
    "#students",
    "#coding",
-   "#techforgood"
+   "#techforgood",
+   "#remotework"
   ],
   "verified": true
  },
  {
   "id": "userinterviews-2026",
   "kind": "earn",
-  "label": "PAID STUDIES",
+  "label": "USER RESEARCH",
   "kicker": "SHARE YOUR OPINION",
   "hero": "1f3a4",
   "badges": [
@@ -2059,10 +2055,10 @@
    "1f381",
    "1f4bb"
   ],
-  "title": "Paid Studies on User Interviews",
-  "highlight": "$45+",
-  "highlightLabel": "AVERAGE PER STUDY (THEY SAY)",
-  "subtitle": "Get paid for surveys, interviews & product tests",
+  "title": "Research Studies on User Interviews",
+  "highlight": "RESEARCH STUDIES",
+  "highlightLabel": "SURVEYS, INTERVIEWS & TESTS",
+  "subtitle": "Take part in surveys, interviews & product tests",
   "host": "User Interviews",
   "location": "Remote · studies vary by country",
   "deadlineISO": "2027-12-31",
@@ -2070,19 +2066,19 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "Average study pays over $45"
+    "t": "Surveys & interviews"
    },
    {
     "e": "1f4c5",
-    "t": "Online studies: $20 to $1,500+"
+    "t": "Product tests from home"
    },
    {
     "e": "1f381",
-    "t": "Paid via gift cards or researcher"
+    "t": "Studies from 30 mins to a few days"
    },
    {
     "e": "1f3e0",
-    "t": "30 mins to several days"
+    "t": "Incentive shown for each study"
    }
   ],
   "eligibility": [
@@ -2095,7 +2091,7 @@
    "Open userinterviews.com",
    "Create a participant profile",
    "Apply to matching studies",
-   "Complete it, receive your incentive"
+   "Complete it from home"
   ],
   "link": "userinterviews.com",
   "sources": [
@@ -2103,10 +2099,9 @@
    "https://www.userinterviews.com/support/incentive-payments"
   ],
   "tags": [
-   "#makemoneyonline",
-   "#sidehustle",
-   "#paidstudies",
-   "#remotework"
+   "#remotework",
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -2168,7 +2163,8 @@
    "#kaggle",
    "#machinelearning",
    "#ai",
-   "#datascience"
+   "#datascience",
+   "#remotework"
   ],
   "verified": true
  },
@@ -2184,8 +2180,8 @@
    "1f3e0"
   ],
   "title": "Micro Tasks on Clickworker",
-  "highlight": "PER TASK",
-  "highlightLabel": "PAID WEEKLY: PAYPAL, PAYONEER & MORE",
+  "highlight": "MICRO TASKS",
+  "highlightLabel": "SMALL ONLINE TASKS, FLEXIBLE HOURS",
   "subtitle": "Text, survey, photo & data tasks from home",
   "host": "clickworker",
   "location": "Remote · where you're allowed to work",
@@ -2194,15 +2190,15 @@
   "perks": [
    {
     "e": "1f4b5",
-    "t": "Fee shown before each task"
+    "t": "Text, survey & data tasks"
    },
    {
     "e": "1f4c5",
-    "t": "Weekly payouts"
+    "t": "Task details shown before you start"
    },
    {
     "e": "1f4b3",
-    "t": "PayPal $10 / Payoneer $20 minimum"
+    "t": "Free to join"
    },
    {
     "e": "1f3e0",
@@ -2219,7 +2215,7 @@
    "Open clickworker.com",
    "Register as a Clickworker",
    "Do the qualification tests",
-   "Complete tasks, get paid weekly"
+   "Complete tasks from home"
   ],
   "link": "clickworker.com",
   "sources": [
@@ -2227,10 +2223,10 @@
    "https://support-workplace.clickworker.com/support/solutions/articles/80000672346-how-do-i-get-paid-for-my-work-"
   ],
   "tags": [
-   "#makemoneyonline",
-   "#sidehustle",
-   "#workfromhome",
-   "#microtasks"
+   "#microtasks",
+   "#remotework",
+   "#careers",
+   "#opportunities"
   ],
   "verified": true
  },
@@ -2291,7 +2287,8 @@
    "#hackathon",
    "#ai",
    "#aiagents",
-   "#coding"
+   "#coding",
+   "#remotework"
   ],
   "verified": true
  },

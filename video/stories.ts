@@ -19,9 +19,12 @@
  */
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
+import { isContest, riskyBits, safeCaption } from "../lib/safety";
 
 const root = path.resolve(__dirname, "..");
 const castDb = JSON.parse(readFileSync(path.join(root, "video", "cast.json"), "utf8"));
+const oppRaw = JSON.parse(readFileSync(path.join(root, "data", "opportunities.json"), "utf8"));
+const oppDb = Array.isArray(oppRaw) ? oppRaw : oppRaw.opportunities;
 
 const ACTS = ["talk", "wave", "cheer", "facepalm", "think", "shrug", "point", "phone", "type", "worried", "thumbs"];
 const MOODS = ["happy", "worried", "think", "shock", "cool"];
@@ -194,6 +197,15 @@ function compile(file: string) {
     for (const b of sc.beats)
       for (const ic of b.card ? [b.card.icon, ...b.card.lines.map((l: string) => l.split("|")[0])] : [])
         if (!icons.has(ic)) throw new Error(`${file}: missing icon ${ic}`);
+  // TikTok safety: no "make money online" hashtags; for upcoming episodes, no pay rates,
+  // payment apps or "get paid" wording (contests may show official prize amounts)
+  head.caption = safeCaption(head.caption ?? "");
+  if ((head.date ?? "") >= new Date().toISOString().slice(0, 10)) {
+    const opp = head.opportunity ? oppDb.find((o: { id: string }) => o.id === head.opportunity) : null;
+    const texts = [head.caption, ...scenes.flatMap((sc: any) => sc.beats.flatMap((b: any) => [b.text ?? b.say ?? "", ...(b.card ? [b.card.title, ...b.card.lines.map((l: string) => l.split("|").slice(1).join("|"))] : [])]))];
+    const bad = riskyBits(texts).filter((t) => !(opp && isContest(opp) && !/paypal|payoneer|airtm|get(ting)? paid|make money|earn money/i.test(t)));
+    if (bad.length) throw new Error(`${file}: risky "earn money" wording for TikTok:\n  - ${bad.join("\n  - ")}`);
+  }
   const cast: Record<string, unknown> = { [guest]: castDb[guest], quddus: castDb.quddus };
   if (!castDb[guest]) throw new Error(`${file}: unknown guest ${guest}`);
   const ep = { id, date: head.date, slot: head.slot, series: "story", brand: head.brand ?? "bingebrain", title: head.title, caption: head.caption, opportunity: head.opportunity, cast, scenes };

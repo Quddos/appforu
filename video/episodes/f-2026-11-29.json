@@ -5,7 +5,7 @@
   "series": "story",
   "brand": "fundintech",
   "title": "Tomy tries micro tasks",
-  "caption": "Small online tasks, paid weekly 💻 On clickworker you see the fee BEFORE each task, and you can cash out via PayPal (from $10) or Payoneer (from $20). Free to join. Comment LINK 👇 #makemoneyonline #sidehustle #workfromhome #remotework",
+  "caption": "Free time + a laptop? 💻 clickworker offers small online tasks (texts, surveys, data checks) that you pick when it suits you. Free to join, not sponsored, and never pay anyone to get work. Comment LINK 👇 #remotework #microtasks #careers #studentlife",
   "opportunity": "clickworker-2026",
   "cast": {
     "tomy": {
@@ -52,7 +52,7 @@
       ],
       "beats": [
         {
-          "title": "SMALL TASKS, WEEKLY PAY?",
+          "title": "SMALL ONLINE TASKS?",
           "sub": "TOMY & QUDDUS",
           "who": "tomy",
           "act": "wave",
@@ -61,15 +61,15 @@
         },
         {
           "who": "tomy",
-          "text": "Quddus, I have ten free hours a week and zero naira to show for it.",
-          "say": "Kuddus, I have ten free hours a week and zero naira to show for it.",
+          "text": "Quddus, I have ten free hours a week and I want to use them better.",
+          "say": "Kuddus, I have ten free hours a week and I want to use them better.",
           "act": "worried",
           "mood": "worried",
           "shot": "close"
         },
         {
           "who": "quddus",
-          "say": "Then try micro tasks. Small online jobs. One platform is clickworker.",
+          "say": "Then try micro tasks. Small online tasks you can do from home. One platform is clickworker.",
           "act": "talk",
           "shot": "close"
         },
@@ -82,15 +82,15 @@
         },
         {
           "who": "quddus",
-          "say": "Things like writing short texts, answering surveys, checking data, or taking photos. Each task shows its fee before you start.",
+          "say": "Things like writing short texts, answering surveys, checking data, or taking photos. Each task shows its details before you start.",
           "act": "talk",
           "card": {
             "icon": "1f4f1",
             "title": "CLICKWORKER",
             "lines": [
-              "1f4b5|Fee shown before each task",
-              "1f4c5|Payouts every week",
-              "1f4b3|PayPal $10 / Payoneer $20 minimum"
+              "1f4dd|Text, survey & data tasks",
+              "2705|Details shown before you start",
+              "1f4c5|Work when it suits you"
             ]
           },
           "shot": "card"
@@ -141,27 +141,27 @@
               "1f310|Open clickworker.com",
               "1f4dd|Register for free",
               "2705|Pass the qualification tests",
-              "1f4b0|Do tasks, get paid weekly"
+              "1f3e0|Pick tasks from home"
             ]
           },
           "shot": "card"
         },
         {
           "who": "tomy",
-          "say": "Will I get rich?",
+          "say": "Is this a big salary?",
           "act": "worried",
           "mood": "worried",
           "shot": "close"
         },
         {
           "who": "quddus",
-          "say": "Honestly, no. It's extra income, not a salary. But it's real, and it's free to join.",
+          "say": "No. It's small, flexible tasks, not a full-time job. And it's free to join. Never pay anyone to get work.",
           "act": "talk",
           "shot": "two"
         },
         {
           "who": "tomy",
-          "say": "Extra income is still income. Let's click!",
+          "say": "Flexible, free, and real. Let's click!",
           "act": "cheer",
           "mood": "happy",
           "shot": "close"
@@ -199,7 +199,7 @@
             "title": "COMMENT \"LINK\"",
             "lines": [
               "1f447|Official link in bio",
-              "1f504|Rolling: register any time"
+              "1f6a8|Free to join, never pay anyone"
             ]
           }
         },
